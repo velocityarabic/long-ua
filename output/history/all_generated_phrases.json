@@ -24727,7 +24727,399 @@
       "transliteration": "U ts’omu ye molóchni produkty?",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-12-01T09:26:36.565061"
+    },
+    {
+      "english": "Where is baggage claim, please?",
+      "ukrainian": "Де отримання багажу, будь ласка?",
+      "transliteration": "De otrymannya bagazhu, budʹ laska?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "My flight is delayed, what now?",
+      "ukrainian": "Мій рейс затримали, що робити?",
+      "transliteration": "Miy reys zatrumaly, shcho robyty?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Is there a free charging station?",
+      "ukrainian": "Тут є безкоштовні зарядки для телефонів?",
+      "transliteration": "Tut ye bezkoshtovni zaryadky dlya telefoniv?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "What time is the next shuttle?",
+      "ukrainian": "О котрій годині наступний шатл?",
+      "transliteration": "O kotoriy hodyni nastupnyy shatl?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Which gate number is boarding now?",
+      "ukrainian": "З якого номеру виходу зараз починають посадку?",
+      "transliteration": "Z yakogo nomeru vykhodu zaraz pochynayutʹ posadku?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "ukrainian": "Де можна купити сім-карту?",
+      "transliteration": "De mozhna kupyty sim-kartu?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Can I bring water through security?",
+      "ukrainian": "Можна взяти воду через контроль безпеки?",
+      "transliteration": "Mozhna vzyaty vodu cherez kontrolʹ bezpeky?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Come over for Sunday dinner, please.",
+      "ukrainian": "Зайди до нас на недільний обід, будь ласка.",
+      "transliteration": "Zaīdy do nas na nedilnyi obid, budʹ laska.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I miss home, let's call tonight.",
+      "ukrainian": "Мені бракує дому, давай подзвонимо сьогодні ввечері.",
+      "transliteration": "Meni brakue dom u, davai podzvony mo sohodni vvecheri.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Can we hang family photos here?",
+      "ukrainian": "Можна повісити тут сімейні фото?",
+      "transliteration": "Mozhna povisy ty tut simeini foto?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "You take the kids, I'll cook.",
+      "ukrainian": "Ти займайся дітьми, а я готуватиму.",
+      "transliteration": "Ty zāimai sia ditʹmy, a ya hotuvaty mu.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Let’s clean the fridge, together.",
+      "ukrainian": "Даваймо почистимо холодильник разом.",
+      "transliteration": "Davai mo po chystymo kholodylʹnyk razom.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "We’ll do laundry after lunch.",
+      "ukrainian": "Почнемо прати після обіду.",
+      "transliteration": "Pochne mo praty pislia obidu.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Breakfast smells good, I'm already smiling.",
+      "ukrainian": "Сніданок так смачно пахне, я вже посміхаюся.",
+      "transliteration": "Snidanok tak smachno pakhe, ya vzhe posmikha yusia.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Your help matters, thank you so much",
+      "ukrainian": "Твоя допомога дуже важлива, дякую тобі",
+      "transliteration": "Tvoya dopomoga duzhe vazhlyva, DYAkuyu tobi",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Please, take your time, I understand",
+      "ukrainian": "Будь ласка, не поспішай, я розумію",
+      "transliteration": "Budʹ laska, ne pospiShai, ya roZumiyu",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "You go first, I’ll be right behind",
+      "ukrainian": "Ти йди першим, я одразу за тобою",
+      "transliteration": "Ty ydi pershym, ya odrazu za toboyu",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I appreciate your patience with me",
+      "ukrainian": "Я ціную твоє терпіння зі мною",
+      "transliteration": "Ya tsinuyu tvoYe terpinya zi mnoyu",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "That was a thoughtful act, really",
+      "ukrainian": "Це був дуже добрий вчинок, справді",
+      "transliteration": "Tse buv duzhe dobriy vchynok, spravdi",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Do you want to sit, I insist",
+      "ukrainian": "Ти хочеш сісти, я наполягаю",
+      "transliteration": "Ty khochesʹ sisty, ya napolyagayU",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Let me know if you need anything",
+      "ukrainian": "Скажи, будь ласка, якщо тобі щось потрібно",
+      "transliteration": "SkazHy, budʹ laska, yakshcho tobi shchosʹ potribno",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I choose progress over comfort.",
+      "ukrainian": "Я обираю прогрес замість комфорту.",
+      "transliteration": "Ya OBYRAYU prohRES zamiST komFORtu.",
+      "category": "Success",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Today I do the next right thing.",
+      "ukrainian": "Сьогодні я роблю наступний правильний крок.",
+      "transliteration": "SʹoGOdnI ya ROBLYU nasTUPnyy PRAvylʹnyy kROK.",
+      "category": "Success",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I make time, then I deliver.",
+      "ukrainian": "Я знаходжу час, а тоді виконую.",
+      "transliteration": "Ya ZNAhoDU CHAS, a TOdi vyKO-nuyu.",
+      "category": "Success",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "No drama, just steady results.",
+      "ukrainian": "Без драми, лише стабільні результати.",
+      "transliteration": "BEZ DRAMy, lyshe stABIlnI reZULʹtaty.",
+      "category": "Success",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I ask for help, and it works.",
+      "ukrainian": "Я прошу допомоги, і це працює.",
+      "transliteration": "Ya prosHU doPOMohy, i tse PRAtsyuye.",
+      "category": "Success",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "My boundaries protect my energy.",
+      "ukrainian": "Мої межі захищають мою енергію.",
+      "transliteration": "MOI MEZHi zaHYsha-yutʹ MOyu eNErHIyu.",
+      "category": "Success",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I turn lessons into action fast.",
+      "ukrainian": "Я швидко перетворюю уроки на дії.",
+      "transliteration": "Ya SHVYDko pereTVOryuyu Uroky na DIYI.",
+      "category": "Success",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "You can make it right, I forgive.",
+      "ukrainian": "Ти можеш усе виправити, я прощаю.",
+      "transliteration": "Ty mozhesh use vypraviti, ya PROshchayu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I forgive you, and I mean it.",
+      "ukrainian": "Я прощаю тебе, і я це маю на увазі.",
+      "transliteration": "Ya PROshchayu tebe, i ya tse mayu NA uvi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Let it go, I won t repeat it.",
+      "ukrainian": "Відпускаю, я більше не повторю це.",
+      "transliteration": "Vidpuskayu, ya bilshe NE povtoryu tse.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "We both deserve peace, so I forgive.",
+      "ukrainian": "Ми обидва заслуговуємо на спокій, тож я прощаю.",
+      "transliteration": "My obydva zasluhovuyemo na SPOKIY, tozh ya PROshchayu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Thank you for owning your mistake.",
+      "ukrainian": "Дякую, що визнав свою помилку, я прощаю.",
+      "transliteration": "Dyakuyu, shcho vyznаv svoю pomylku, ya PROshchayu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I forgive you, even if it stings.",
+      "ukrainian": "Я прощаю тебе, навіть якщо ще болить.",
+      "transliteration": "Ya PROshchayu tebe, navit yakshcho shche BOLIT.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Let’s reset, no more coldness.",
+      "ukrainian": "Давай перезавантажимось, без цієї холодності.",
+      "transliteration": "Davay perezavantazhimоs, bez tsiyeyi kholodnosti.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Choose one brave thing, then do it.",
+      "ukrainian": "Обери одну сміливу річ, і зроби її.",
+      "transliteration": "Obery odnu SIMILIVU rich, i zroby YIЇ.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Your future self is rooting for you.",
+      "ukrainian": "Твій майбутній я підбадьорює тебе.",
+      "transliteration": "TviЙ maybutniЙ ya pidbad’oryuye tebe.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Start with a beginner’s pace.",
+      "ukrainian": "Почни з темпу новачка.",
+      "transliteration": "Pochne z TEMPУ novoCHKA.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Let your effort be the proof.",
+      "ukrainian": "Нехай твій труд буде доказом.",
+      "transliteration": "Nekhай tviy trud buDE DOkazom.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Make room for progress today.",
+      "ukrainian": "Знайди місце для поступу вже сьогодні.",
+      "transliteration": "Znaydy mIisce dlya postupu vzhe sO’godni.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Small steps count more than waiting.",
+      "ukrainian": "Малі кроки важать більше, ніж чекати.",
+      "transliteration": "Mali krokI vaZhat bilshe, nizh chekaty.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Say yes to what lights you up.",
+      "ukrainian": "Скажи так тому, що тебе запалює.",
+      "transliteration": "Skazhy tak tomu, shcho tebe zapalyuye.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Could we make a toast now?",
+      "ukrainian": "Можемо зробити тост зараз?",
+      "transliteration": "Mozhemo zrobyty tost zaraz?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Where should I put my gift?",
+      "ukrainian": "Куди мені покласти подарунок?",
+      "transliteration": "Kudy meni poklasty podarunok?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Is there music for dancing?",
+      "ukrainian": "Чи буде музика для танців?",
+      "transliteration": "Chy bude muzyka dlya tantsiv?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Do you need help with decor?",
+      "ukrainian": "Тобі потрібна допомога з декором?",
+      "transliteration": "Tobi potribna dopomoha z dekorom?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "I love your theme, it s fun!",
+      "ukrainian": "Мені подобається ваша тематика, це так весело!",
+      "transliteration": "Meni podobaetsya vasha tematyka, tse tak veselo!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Can we have seconds of dessert?",
+      "ukrainian": "Можна ще трохи десерту?",
+      "transliteration": "Mozhna shche trоshky desertu?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Someone is missing a plate here.",
+      "ukrainian": "Тут, схоже, комусь бракує тарілки.",
+      "transliteration": "Tut, skhozhe, komus brakuye tarilky.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Is the bread still warm right now?",
+      "ukrainian": "Хліб ще теплий зараз?",
+      "transliteration": "Khlib shche teplyy zaraz?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Can I have butter on the side?",
+      "ukrainian": "Можна масло окремо?",
+      "transliteration": "Mozhna maslo okremo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Do you have homemade jam today?",
+      "ukrainian": "У вас сьогодні є домашнє варення?",
+      "transliteration": "U vas s'ogodni ye domashnye varennya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "What espresso size do you recommend?",
+      "ukrainian": "Який розмір еспресо ви радите?",
+      "transliteration": "Yakyy rozmir espresso vy radíte?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Could I get a cappuccino size change?",
+      "ukrainian": "Можна, будь ласка, інший розмір капучино?",
+      "transliteration": "Mozhna, bud' laska, inshyy rozmir kapuchyno?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Is this muffin blueberry, or mixed?",
+      "ukrainian": "Це кекс з чорницею чи змішаний?",
+      "transliteration": "Tse keks z chornytseyu chy zmishanyy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-02T16:13:18.675180"
+    },
+    {
+      "english": "Do you have savory pastries for lunch?",
+      "ukrainian": "У вас є несолодка випічка на обід?",
+      "transliteration": "U vas ye nesolodka vypechka na obid?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-02T16:13:18.675180"
     }
   ],
-  "last_updated": "2026-12-01T09:26:36.565061"
+  "last_updated": "2026-12-02T16:13:18.675180"
 }

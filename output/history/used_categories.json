@@ -703,7 +703,39 @@
     {
       "category": "Ordering Food & Dining",
       "date": "2026-12-01"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-02"
     }
   ],
-  "last_updated": "2026-12-01T09:26:36.585971"
+  "last_updated": "2026-12-02T16:13:18.696880"
 }
