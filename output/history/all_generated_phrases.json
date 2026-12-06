@@ -25903,7 +25903,399 @@
       "transliteration": "Skilky koshtuie snidanok dlia odniiei liudyny?",
       "category": "Hotel & Accommodation",
       "generated_at": "2026-12-05T02:30:08.965362"
+    },
+    {
+      "english": "I am calling about the appointment.",
+      "ukrainian": "Я дзвоню щодо нашої домовленості.",
+      "transliteration": "Ya dzvonyu SHCHODO nashoi domovlenosti.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Sorry, I got disconnected mid-call.",
+      "ukrainian": "Вибач, з’єднання обірвалось під час розмови.",
+      "transliteration": "Vybach, ziednannya OBIRVALOS pid chas rozmovy.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Let’s move this to later, okay?",
+      "ukrainian": "Давай перенесемо на пізніше, добре?",
+      "transliteration": "Davai perenesemo na PIZNISHE, dobre?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Could we talk after lunch instead?",
+      "ukrainian": "Можемо поговорити після обіду?",
+      "transliteration": "Mozhemo POgovoryty pislya OBidu?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I need your help, quick question.",
+      "ukrainian": "Мені потрібна твоя допомога, одне питання.",
+      "transliteration": "Meni potribna TVOYA dopomoga, ODNE pytannya.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I am outside, where should I meet you?",
+      "ukrainian": "Я вже надворі, де саме зустрінемось?",
+      "transliteration": "Ya vzhe NADVORI, de SAME zustrinemosia?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Thanks, call you as soon as I can.",
+      "ukrainian": "Дякую, я подзвоню тобі, як тільки зможу.",
+      "transliteration": "Dyakuyu, ya podzvonyu Tobi, yak tilʹky zmozhu.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I do it even when it’s messy.",
+      "ukrainian": "Я роблю це навіть коли все плутається.",
+      "transliteration": "Ya roblyu tse navit koli vse plutaetsya.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I keep going, one minute at a time.",
+      "ukrainian": "Я рухаюся далі, по хвилині за раз.",
+      "transliteration": "Ya rukhayusya dali, po khvylynі za raz.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Small progress still counts today.",
+      "ukrainian": "Сьогодні навіть малий поступ має значення.",
+      "transliteration": "Sogodni navit malyy postup maye znachennya.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I reframe the struggle as practice.",
+      "ukrainian": "Я переосмислюю труднощі як тренування.",
+      "transliteration": "Ya pereosmyslyuyu trudnoshchi yak trenuvannya.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I won’t negotiate with my quitting.",
+      "ukrainian": "Я не торгуюся з думкою здатися.",
+      "transliteration": "Ya ne torguyusya z dumkoyu zdatsya.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Today I choose consistency over hype.",
+      "ukrainian": "Сьогодні я обираю стабільність замість сплеску.",
+      "transliteration": "Sogodni ya obirayU stabilnist zamist splесku.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I finish, then I rest without guilt.",
+      "ukrainian": "Я доробляю, а тоді відпочиваю без провини.",
+      "transliteration": "Ya doroblyayu, a potim vidpochivayu bez provyny.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I feel homesick, missing home right now.",
+      "ukrainian": "Мені трохи сумно, я сумую за домом.",
+      "transliteration": "Meni trochy sumno, ya sumaiu za domom",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I’m proud, but I’m nervous too.",
+      "ukrainian": "Я пишаюся собою, але мені трохи страшнувато.",
+      "transliteration": "Ya pyshaiusiam soboiu, ale meni trochy strashnyuvato",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "That comment stung more than I said.",
+      "ukrainian": "Ті слова мене зачепили сильніше, ніж я показав.",
+      "transliteration": "Ti slova mene zachepyly sylnishe, nizh ya pokazav",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I feel hopeful today, surprisingly hopeful.",
+      "ukrainian": "Сьогодні в мене надія, і це відчувається.",
+      "transliteration": "Sogodni v mene nadiia, i tse vidchuvaietsia",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I’m burning with curiosity right now.",
+      "ukrainian": "Мене зараз розпирає цікавість, не можу мовчати.",
+      "transliteration": "Mene zaraz rozpyraye tsikavist, ne mozhу movchaty",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I’m a bit resentful, I admit it.",
+      "ukrainian": "Я трохи злюся на це, чесно кажучи.",
+      "transliteration": "Ya trochy zliusya na tse, chesno kazhuchy",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I feel calm, like things are aligned.",
+      "ukrainian": "Мені спокійно, ніби все стало на свої місця.",
+      "transliteration": "Meni spokojno, nibi vse stalo na svoi mistsia",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "What exactly do we want to change?",
+      "ukrainian": "Чого ми насправді хочемо досягти?",
+      "transliteration": "Choho my naspravdi khochmo dosiahty?",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Tell me our real reason, plainly.",
+      "ukrainian": "Скажи, будь ласка, справжню причину.",
+      "transliteration": "Skazhy, bud laska, spravzhniu prychynu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Let’s pick the purpose before actions.",
+      "ukrainian": "Спершу визначмо мету, потім діємо.",
+      "transliteration": "Spershu vyznachmo metu, potim diiemo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "How will we measure success today?",
+      "ukrainian": "Як ми сьогодні виміряємо успіх?",
+      "transliteration": "Yak my s'ohodni vymiriayemo uspikh?",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "What should this lead to next?",
+      "ukrainian": "До чого це має привести далі?",
+      "transliteration": "Do choho tse maie pryvesty dali?",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "We’re doing this to solve something.",
+      "ukrainian": "Ми робимо це, щоб розв’язати проблему.",
+      "transliteration": "My robymo tse, shchob rozviazaty problemy.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Keep it practical, with a purpose.",
+      "ukrainian": "Нам потрібна практична мета, без зайвого.",
+      "transliteration": "Nam potribna praktychna meta, bez zaivogo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Write goals, then act on one.",
+      "ukrainian": "Запиши цілі, а потім зроби одне діло.",
+      "transliteration": "Zapysh tseli, a potim zroby odne dilo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Turn fear into a small experiment.",
+      "ukrainian": "Перетвори страх на маленький експеримент.",
+      "transliteration": "Peretvory strakh na malenkyy eksperyment.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Ask, what am I avoiding today?",
+      "ukrainian": "Скажи собі, що я уникаю сьогодні?",
+      "transliteration": "Skazhy sobi, shcho ya unikayu sʹohodni?",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Clean one thing, clear your mind.",
+      "ukrainian": "Прибери одну річ, і думки стануть легші.",
+      "transliteration": "Prybyray odnu rich, i dumky stanutʹ lehšchi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Name your emotion, then slow down.",
+      "ukrainian": "Назви емоцію, а тоді сповільнись.",
+      "transliteration": "Nazvy emotsiyu, a todі spovilʹnisʹ.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Say one honest compliment to yourself.",
+      "ukrainian": "Скажи собі чесний комплімент, один.",
+      "transliteration": "Skazhy sobi chesnyy kompliment, odyn.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Practice focus by reading one page.",
+      "ukrainian": "Потренуй увагу, прочитай одну сторінку.",
+      "transliteration": "Potrenuy uvahu, prochyta y odnu storinku.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I feel my muscles waking up.",
+      "ukrainian": "Я відчуваю, як м’язи прокидаються.",
+      "transliteration": "Ya vidchuvayu, yak myazy prokyvayutsya.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Mindset on, distractions off today.",
+      "ukrainian": "Думки зібрані, відволікання вимкнені сьогодні.",
+      "transliteration": "Dumky zibrani, vidvolikannya vykliucheni sogodni.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I’m learning good technique, slowly.",
+      "ukrainian": "Я вчуся техніці правильно, повільно.",
+      "transliteration": "Ya vchuysya tekhnitsi pravilno, povilno.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "That burn means I’m doing it right.",
+      "ukrainian": "Це печіння означає, що я роблю правильно.",
+      "transliteration": "Tse pechinnya oznachaye, shcho ya robyu pravilno.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I set a timer and start.",
+      "ukrainian": "Я ставлю таймер і починаю.",
+      "transliteration": "Ya stavlyu taymer i pochynayu.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "フォーム check: breathe, brace, then move.",
+      "ukrainian": "Тримай корпус, дихай, і рухайся.",
+      "transliteration": "Trymay korpus, dyhay, i ruhayusya.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I keep my pace steady today.",
+      "ukrainian": "Сьогодні я тримаю темп рівним.",
+      "transliteration": "Sogodni ya trymau temp rivnym.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "How’s it going, tell me.",
+      "ukrainian": "Як справи, розкажи.",
+      "transliteration": "Yak spravy, rozkazhy.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I’m totally wiped out today.",
+      "ukrainian": "Мене сьогодні просто виносить.",
+      "transliteration": "Mene sʹohodni prosto vynosytʹ.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "That’s a long shot, though.",
+      "ukrainian": "Шанси слабенькі, але спробувати можна.",
+      "transliteration": "Shansy slabеньki, ale sprobyvaty mozhna.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Come on, don’t be like that.",
+      "ukrainian": "Та ти що, не роби так.",
+      "transliteration": "Ta ty shcho, ne roby tak.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I’m keeping it low-key, okay?",
+      "ukrainian": "Я тихенько, без зайвого шуму.",
+      "transliteration": "Ya tyhenʹko, bez zayvoho shumu.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Don’t worry, I’ve got it covered.",
+      "ukrainian": "Не переймайся, я вже це вирішив.",
+      "transliteration": "Ne pereymaysya, ya vzhe tse vyrishyv.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "You’re overreacting, seriously.",
+      "ukrainian": "Ти перегинаєш, чесно кажучи.",
+      "transliteration": "Ty perehynayesh, chesno kazhuchy.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I make coffee, then check messages.",
+      "ukrainian": "Я варю каву, потім перевіряю повідомлення.",
+      "transliteration": "Ya variu kavu, potim pereviriaiemo povidomlennia.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I wash my face before I leave.",
+      "ukrainian": "Я вмиваюся перед тим як вийти.",
+      "transliteration": "Ya vmyvaiusia pered tym yak vyity.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I quickly answer work emails first.",
+      "ukrainian": "Я швидко відповідаю на робочі листи спочатку.",
+      "transliteration": "Ya shvydko vidpovidaiu na robochi lysty spochatku.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I take vitamins with breakfast.",
+      "ukrainian": "Я беру вітаміни разом із сніданком.",
+      "transliteration": "Ya beru vitaminу razom iz snidankom.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I water my plants every morning.",
+      "ukrainian": "Я поливаю свої рослини щоранку.",
+      "transliteration": "Ya polyvaiu svoi roslyny shchoranku.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I tidy the kitchen, just five minutes.",
+      "ukrainian": "Я прибираю кухню, лише п’ять хвилин.",
+      "transliteration": "Ya prybyrai u kukhniu, lyshe piat khvylyn.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "I brew tea while I start work.",
+      "ukrainian": "Я заварюю чай, поки починаю працювати.",
+      "transliteration": "Ya zavariuiu chai, poky pochynaiu pratsiuvaty.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T01:44:48.010080"
     }
   ],
-  "last_updated": "2026-12-05T02:30:08.965362"
+  "last_updated": "2026-12-06T01:44:48.010080"
 }
