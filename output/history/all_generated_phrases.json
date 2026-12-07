@@ -26295,7 +26295,399 @@
       "transliteration": "Ya zavariuiu chai, poky pochynaiu pratsiuvaty.",
       "category": "Daily Routine",
       "generated_at": "2026-12-06T01:44:48.010080"
+    },
+    {
+      "english": "Take time to reflect, then decide.",
+      "ukrainian": "Зроби паузу для роздумів, а тоді вирішуй.",
+      "transliteration": "Zroby pauzu dlya rozdumiv, a togdi vyrishui.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Wise people ask, not accuse.",
+      "ukrainian": "Мудрі люди питають, а не звинувачують.",
+      "transliteration": "Mudri liudy pytaiut, a ne zvynuvachuiut.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Choose long-term peace over short wins.",
+      "ukrainian": "Обирай мир надовше, а не короткі перемоги.",
+      "transliteration": "Obyray myr nadovshe, a ne korotki peremohy.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Let mistakes teach, not shame you.",
+      "ukrainian": "Нехай помилки вчать, а не принижують.",
+      "transliteration": "Nekhai pomylky vchaiut, a ne pryzhyvuiut.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Speak slower, choose kinder words.",
+      "ukrainian": "Кажи повільніше, обирай лагідніші слова.",
+      "transliteration": "Kazh pyvilnishe, obyray lAhidnishI slova.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Be consistent, even on easy days.",
+      "ukrainian": "Будь послідовним навіть у прості дні.",
+      "transliteration": "Bud be poslidovnym navit u prosti dni.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Trust evidence, even if it hurts.",
+      "ukrainian": "Довіряй фактам, навіть якщо боляче.",
+      "transliteration": "Doviriai faktam, navit yakshcho boleche.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I’ll try the rough version first.",
+      "ukrainian": "Я спробую грубий варіант спочатку.",
+      "transliteration": "Ya sprobuyu hrubyy variant spochatku.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Let’s make it playful, then useful.",
+      "ukrainian": "Зробімо це грайливим, а потім корисним.",
+      "transliteration": "Zrobyimo tse hraylyvym, a potim korysnym.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Pick one color, then start.",
+      "ukrainian": "Обери один колір, і починай.",
+      "transliteration": "Obery odyn kolir, i pochynay.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Trade rules for curiosity today.",
+      "ukrainian": "Сьогодні обміняй правила на цікавість.",
+      "transliteration": "S'ohodni obminyay pravyla na tsikavist'.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I’ll invent my own deadline.",
+      "ukrainian": "Я придумаю собі власний дедлайн.",
+      "transliteration": "Ya prydumayu sobi vlasnyy deadline.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "What if I start mid-sentence?",
+      "ukrainian": "А що як почати на середині речення?",
+      "transliteration": "A shcho yak pochaty na seredyni rechennya?",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Sing it in your head first.",
+      "ukrainian": "Спочатку проспівай це в голові.",
+      "transliteration": "Spochatku prospivay tse v holovi.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Joy shows up when I notice.",
+      "ukrainian": "Радість приходить, коли я помічаю.",
+      "transliteration": "Radist pohodyt, koly ya pomichayu.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I thank my body, feel happier.",
+      "ukrainian": "Я дякую тілу, і радість зростає.",
+      "transliteration": "Ya diyakuye tilu, i radist zrostaye.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "A good laugh bubbles up fast.",
+      "ukrainian": "Хороший сміх швидко піднімається.",
+      "transliteration": "Horoschyi smikh shvydko pidnimayetsya.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I text a friend, joy follows.",
+      "ukrainian": "Я пишу другу, і радість поруч.",
+      "transliteration": "Ya pyschu drugu, i radist poruch.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "The sky looks extra beautiful today.",
+      "ukrainian": "Небо сьогодні виглядає надзвичайно гарним.",
+      "transliteration": "Nebo s'ogodni vyhlyadaye nadzvychaino harnym.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I hold the tiny win, proudly.",
+      "ukrainian": "Я тримаю маленьку перемогу, з гордістю.",
+      "transliteration": "Ya trymayu malenk...u peremohu, z hordistyu.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Joy tastes like fresh tea and sun.",
+      "ukrainian": "Радість має смак свіжого чаю й сонця.",
+      "transliteration": "Radist maye smak sviyezho chayu i sontsya.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Joy arrives when I stop rushing.",
+      "ukrainian": "Щастя приходить, коли я перестаю поспішати.",
+      "transliteration": "Schastya prybuvaye, koly ya perestayu pospyshchaty.",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I celebrate progress, even quietly.",
+      "ukrainian": "Я святкую поступ, навіть тихо.",
+      "transliteration": "Ya sviatkuyu postup, navit tyho.",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "My home feels lighter today.",
+      "ukrainian": "Мій дім сьогодні легший.",
+      "transliteration": "Miy dim sogodni lekhshyy.",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I choose wonder over worry, today.",
+      "ukrainian": "Я обираю подив замість хвилювань, сьогодні.",
+      "transliteration": "Ya obyrayu dyvynu zamist khvylyuvan, sogodni.",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Gratitude turns small moments into gold.",
+      "ukrainian": "Пoдяка перетворює дрібні миті на золото.",
+      "transliteration": "Podyaka peretvoryuye dribni mity na zoloto.",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I let myself enjoy this moment.",
+      "ukrainian": "Я дозволяю собі насолодитися цією миттю.",
+      "transliteration": "Ya dozvolyayu sobi nasolodytysya tsiyeyu myttyu.",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "A kind thought makes my day brighter.",
+      "ukrainian": "Добра думка робить мій день яскравішим.",
+      "transliteration": "Dobra dumka robyt moy den yaskravishym.",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Your smile keeps me grounded, always.",
+      "ukrainian": "Твоя усмішка тримає мене на землі завжди.",
+      "transliteration": "Tvoja USMISHKA trymaje mene na zemli zavzhdy.",
+      "category": "Love",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I want your peace, not pressure.",
+      "ukrainian": "Я хочу твого спокою, а не тиску.",
+      "transliteration": "Ja khochu tvoho SPOKOJu, a ne tysku.",
+      "category": "Love",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Let me hold you when it’s hard.",
+      "ukrainian": "Дай мені обійняти тебе, коли важко.",
+      "transliteration": "Daj meni OBIMjAty tebe, koly vazhko.",
+      "category": "Love",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I’m proud of us, right now.",
+      "ukrainian": "Я пишаюся нами, прямо зараз.",
+      "transliteration": "Ja pyshajusja nаmy, prjamo zaraz.",
+      "category": "Love",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "When you trust me, I bloom.",
+      "ukrainian": "Коли ти мені віриш, я розквітаю.",
+      "transliteration": "Koly ty meni VIruish, ja rozkvitAju.",
+      "category": "Love",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I notice what you do for us.",
+      "ukrainian": "Я бачу, що ти робиш для нас.",
+      "transliteration": "Ja BACHU, sho ty robysh dlya nas.",
+      "category": "Love",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Take my hand, we’ll be okay.",
+      "ukrainian": "Візьми мою руку, ми впораємось.",
+      "transliteration": "VIZMY moju ruku, my vporaemosj.",
+      "category": "Love",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Call for help if you can.",
+      "ukrainian": "Якщо можеш, поклич допомогу.",
+      "transliteration": "Yakshcho mozhesh, poklych dopomohu.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Move away from danger, please.",
+      "ukrainian": "Будь ласка, відійди від небезпеки.",
+      "transliteration": "Budʹ laska, vidiydy vid nebezpeky.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Do you feel like passing out?",
+      "ukrainian": "Тобі здається, що можеш знепритомніти?",
+      "transliteration": "Tobi zdayetʹsya, shcho mozhesh zneprytomnyty?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Rinse chemicals off your skin now.",
+      "ukrainian": "Промий хімікати з шкіри зараз.",
+      "transliteration": "Promyy khimіkaty z shkiry zaraz.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "How long ago did this start?",
+      "ukrainian": "Скільки часу минуло від початку?",
+      "transliteration": "Skilʹky chasu mynulo vid pochatku?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Is there a rash or hives?",
+      "ukrainian": "У тебе є висип або кропив’янка?",
+      "transliteration": "U tebe ye vysyp abo kropyvʹyanka?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Are you wheezing, like whistling?",
+      "ukrainian": "Чути свистячі хрипи під час дихання?",
+      "transliteration": "Chuty svystyachi khrypy pid chas dykhannya?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Can I take you out this week?",
+      "ukrainian": "Можна запросити тебе кудись цього тижня?",
+      "transliteration": "Mozhna zaprosyty tebe kudysʹʹ cʹoho tyzhnia?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I love hearing your stories, honestly.",
+      "ukrainian": "Мені дуже подобається слухати твої історії, чесно.",
+      "transliteration": "Meni duzhe podobaetsia slukhaty tvoji istoriji, chesno.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Do you want to meet somewhere quiet?",
+      "ukrainian": "Хочеш зустрітися десь у спокійному місці?",
+      "transliteration": "Khochesh zustrichatysia desʹ u spokijnomu mistsi?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I like your smile, it’s real.",
+      "ukrainian": "Мені подобається твоя усмішка, вона щира.",
+      "transliteration": "Meni podobaetsia tvoja usmishka, vona shchira.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I’m feeling a spark, are you?",
+      "ukrainian": "Мені здається, між нами є іскра, як думаєш?",
+      "transliteration": "Meni zdaietsia, mizh namy ye iskra, iak dumaiesh?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Tell me what you’re excited about lately.",
+      "ukrainian": "Розкажи, що тебе зараз найбільше надихає.",
+      "transliteration": "Rozkazhy, shcho tebe zaraz naibilshe nadykhaie.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I’d love to learn you slowly.",
+      "ukrainian": "Мені хочеться пізнавати тебе не поспішаючи.",
+      "transliteration": "Meni khochetsia piznavaty tebe ne pospishaiuchy.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Do you know where the cloakroom is?",
+      "ukrainian": "Ти знаєш, де гардероб?",
+      "transliteration": "Ty znayesh, de garderob?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "What s your Ukrainian name, please?",
+      "ukrainian": "Як вас звати українською, будь ласка?",
+      "transliteration": "Yak vas zvaty ukrayinskoyu, bud laska?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Where can I sit comfortably nearby?",
+      "ukrainian": "Де тут можна сісти зручно поруч?",
+      "transliteration": "De tut mozhna sisty zruchno poruch?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Thanks for helping me find this.",
+      "ukrainian": "Дякую, що підказали, як знайти це.",
+      "transliteration": "Dyakuyu, shcho pidkazaly, yak zNaity tse.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "Is it okay if I join you?",
+      "ukrainian": "Можна я приєднаюся до вас?",
+      "transliteration": "Mozhna ya pryiednayusya do vas?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I love your laugh, honestly.",
+      "ukrainian": "Мені дуже подобається твій сміх, чесно.",
+      "transliteration": "Meni duzhe podobaetsya tviy sMikh, chesno.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T01:55:41.232056"
+    },
+    {
+      "english": "I m trying Ukrainian, slowly but proudly.",
+      "ukrainian": "Я вчу українську, повільно, але з гордістю.",
+      "transliteration": "Ya vchu ukrayinsku, povilno, ale z hordistyu.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T01:55:41.232056"
     }
   ],
-  "last_updated": "2026-12-06T01:44:48.010080"
+  "last_updated": "2026-12-07T01:55:41.232056"
 }
