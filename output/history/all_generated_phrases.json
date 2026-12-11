@@ -27863,7 +27863,399 @@
       "transliteration": "Ya zgrivay u sviy holos, i den teplishaye.",
       "category": "Positive Life",
       "generated_at": "2026-12-10T08:53:49.415335"
+    },
+    {
+      "english": "Thank you for the honest feedback.",
+      "ukrainian": "Дякую за чесний відгук.",
+      "transliteration": "DyakuI za chesnyy vidguk.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Your calm voice helped me.",
+      "ukrainian": "Твій спокійний голос мене заспокоїв.",
+      "transliteration": "TviI spokIynyy holos mene zaspoKoIV.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Thank you for your time today.",
+      "ukrainian": "Дякую тобі за твій час сьогодні.",
+      "transliteration": "DyakuI tobi za tviy chas sohodni.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I feel better because of you.",
+      "ukrainian": "Мені стало легше завдяки тобі.",
+      "transliteration": "Meni stalo lehshe zavyaky tobi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Your help was exactly what I needed.",
+      "ukrainian": "Твоя допомога була саме тим, що мені треба.",
+      "transliteration": "Tvoya dopomoha bula same tym, shcho meni trebа.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I really needed that reminder.",
+      "ukrainian": "Мені це дуже було потрібно, дякую.",
+      "transliteration": "Meni tse duzhe bulo potribno, dyakuI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Thank you for standing by me.",
+      "ukrainian": "Дякую, що ти поруч у складні моменти.",
+      "transliteration": "DyakuI, shcho ty poruch u skladni momenty.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Come to my wedding, celebrate together",
+      "ukrainian": "Зайди на моє весілля, святкуймо разом",
+      "transliteration": "ZaÍdy na moje vesíllia, sviatkujmo razon",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "We decorate eggs for spring, quietly",
+      "ukrainian": "Ми розмальовуємо писанки на весну",
+      "transliteration": "My rozmalovujemo pysanky na vesnu",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "At the fair, try homemade varenyky",
+      "ukrainian": "На ярмарку спробуй домашні вареники",
+      "transliteration": "Na yarmárku sprobuІ domáshni varenýky",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "We sing spring songs at sunrise",
+      "ukrainian": "Ми співаємо веснянки на світанку",
+      "transliteration": "My spivayemo vesnianky na svidánku",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Tonight we set a festive table",
+      "ukrainian": "Сьогодні ввечері накриваємо святковий стіл",
+      "transliteration": "Siohodni vvecheri nakryvaemo sviatkovyi stil",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "After work, we visit folk exhibitions",
+      "ukrainian": "Після роботи ходимо на виставки народної творчості",
+      "transliteration": "Pislia roboty hodimo na vystavky narodnoyi tvorchosti",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "We play music at housewarming nights",
+      "ukrainian": "На новосілля вмикаємо музику й танцюємо",
+      "transliteration": "Na novosillia vmykayemo muzyku y tantsyuiemo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "That’s a solid idea, honestly.",
+      "ukrainian": "Це справді розумна ідея.",
+      "transliteration": "Tse spravdi rozumna ideya.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I’m on the same page as you.",
+      "ukrainian": "Ми з тобою мислимо однаково.",
+      "transliteration": "My z toboyu myslimo odnakovo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Okay, I’m convinced—let’s go.",
+      "ukrainian": "Добре, мене переконали, тож давай.",
+      "transliteration": "Dobre, mene perekonaly, tozh davay.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I’ll back you up on this.",
+      "ukrainian": "Я тебе підтримую в цьому питанні.",
+      "transliteration": "Ya tebe pidtrymuyu v tsomu pytanni.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Yes, that works for me perfectly.",
+      "ukrainian": "Так, мені це підходить ідеально.",
+      "transliteration": "Tak, meni tse pidkhodyt ideal'no.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I’m comfortable with that choice.",
+      "ukrainian": "Мені спокійно з цим рішенням.",
+      "transliteration": "Meni spil'no z tsym rishennyam.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Let’s do it your way.",
+      "ukrainian": "Давай зробимо так, як ти хочеш.",
+      "transliteration": "Dayvay zroby`mo tak, yak ty khochesh.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Set priorities, then pause between tasks",
+      "ukrainian": "Розстав пріоритети, а потім роби паузи між справами",
+      "transliteration": "Rozstav priorytety, a potim roby pa uzy mizh spravam y",
+      "category": "Balance",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Balance your day with one real break",
+      "ukrainian": "Збалансуй свій день одним справжнім відпочинком",
+      "transliteration": "Zbalansuй sviy den odnym spravzhnim vidpochynkom",
+      "category": "Balance",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Loosen your grip, breathe, keep going",
+      "ukrainian": "Розтисни хватку, подихай і рухайся далі",
+      "transliteration": "Roztysn y khvatku, podykhay i rukhaysya dali",
+      "category": "Balance",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Choose one pace, not five stress levels",
+      "ukrainian": "Обери один темп, а не п’ять рівнів тривоги",
+      "transliteration": "Obery odyn temp, a ne p'yat ryv niv tryvogy",
+      "category": "Balance",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Eat slowly, stop before you’re full",
+      "ukrainian": "Їж повільно, зупинися ще до повного сиття",
+      "transliteration": "Yizh povilno, zupyny sa shche do povnoho syttya",
+      "category": "Balance",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Stand up, shake out tension, reset",
+      "ukrainian": "Встань, струсни напругу й перезавантажся",
+      "transliteration": "Vstan, strusny napruhu y perezavantazhsya",
+      "category": "Balance",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Let your inbox wait, you’re human",
+      "ukrainian": "Нехай пошта трохи зачекає, ти ж жива людина",
+      "transliteration": "Nekhay poshta tro khy che kay e, ty zh zhyva lyudyna",
+      "category": "Balance",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I track growth, not just outcomes",
+      "ukrainian": "Я відстежую зростання, а не лише результат",
+      "transliteration": "Ya vidstezhuyu zrostannya, a ne lishe rezul'tat",
+      "category": "Growth",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "My patience grows when progress slows",
+      "ukrainian": "Моя терплячість росте, коли прогрес гальмує",
+      "transliteration": "Moya terplyachist' roste, koly prohres hal'muye",
+      "category": "Growth",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I restart without shame, again",
+      "ukrainian": "Я починаю заново без сорому, знову",
+      "transliteration": "Ya pochynayu zanovo bez soromu, znovu",
+      "category": "Growth",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I turn lessons into real changes",
+      "ukrainian": "Я перетворюю уроки на справжні зміни",
+      "transliteration": "Ya peretvoryuyu uroky na spravzhni zminy",
+      "category": "Growth",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "My body and mind recover together",
+      "ukrainian": "Моє тіло й розум відновлюються разом",
+      "transliteration": "Moye tilo y rozum vidnovlyuyut'sya razom",
+      "category": "Growth",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I practice confidence in small moments",
+      "ukrainian": "Я треную впевненість у маленьких моментах",
+      "transliteration": "Ya trenuyu vpevnenist' u malenkikh momentakh",
+      "category": "Growth",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I celebrate effort, even before results",
+      "ukrainian": "Я святкую старання, навіть до результатів",
+      "transliteration": "Ya svyatkuyu starannya, navit' do rezul'tativ",
+      "category": "Growth",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I ground myself, feet on the floor.",
+      "ukrainian": "Я заземляюся, ступнями на підлозі.",
+      "transliteration": "Ya zatemlyayusya, stupnyamy na pidlozi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Shoulders up? I let them fall.",
+      "ukrainian": "Плечі вгору? Я даю їм опуститися.",
+      "transliteration": "Plechі vuhoru? Ya dayu yіm opustytysya.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I notice five things, then breathe.",
+      "ukrainian": "Я помічаю п’ять речей, і дихаю.",
+      "transliteration": "Ya pomichayu pyat rechey, i dyhayu.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "My jaw softens, my mind follows.",
+      "ukrainian": "Моя щелепа розслабляється, і розум за нею.",
+      "transliteration": "Moya shchelepa rozslablyayetsya, i rozum za neyiu.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I speak to myself kindly, now.",
+      "ukrainian": "Я говорю з собою лагідно, зараз.",
+      "transliteration": "Ya hovoryu z soboyu lagidno, zaraz.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "Today, I choose fewer thoughts, gently.",
+      "ukrainian": "Сьогодні я обираю менше думок, м’яко.",
+      "transliteration": "S’ogodni ya obyrayU menshe dumok, myakO.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "This feeling will pass, I trust.",
+      "ukrainian": "Це відчуття мине, я довіряю.",
+      "transliteration": "Tse vidchuttya mynE, ya doviryayu.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I speak up, even if I’m scared.",
+      "ukrainian": "Я висловлююся, навіть якщо мені страшно.",
+      "transliteration": "Ya vyslovlyuyusya, NAVITʹ yakshcho meni strashno.",
+      "category": "Courage",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I can’t control fear, but I move.",
+      "ukrainian": "Я не керую страхом, але я дію.",
+      "transliteration": "Ya ne keruyu strakhom, ale ya DІYu.",
+      "category": "Courage",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I said it, and I meant it.",
+      "ukrainian": "Я це сказав, і я так вважаю.",
+      "transliteration": "Ya tse skazav, i ya tak vvazhayu.",
+      "category": "Courage",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I will try, one step at a time.",
+      "ukrainian": "Я спробую, крок за кроком.",
+      "transliteration": "Ya sprobuyu, KROK za KROKOM.",
+      "category": "Courage",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I ask for clarification, not assumptions.",
+      "ukrainian": "Я уточнюю, а не гадала.",
+      "transliteration": "Ya utochnyuyu, a ne hadala.",
+      "category": "Courage",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I admit mistakes, then I fix them.",
+      "ukrainian": "Я визнаю помилки, а потім виправляю.",
+      "transliteration": "Ya vyznayu pomylky, a POTIM vypravlyayu.",
+      "category": "Courage",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I go anyway, even when it’s tense.",
+      "ukrainian": "Я піду, навіть коли напружено.",
+      "transliteration": "Ya PIDu, navitʹ koly napruzheno.",
+      "category": "Courage",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I’ve got the right words, watch.",
+      "ukrainian": "Я маю правильні слова, дивись.",
+      "transliteration": "Ya mayu pravylnі slova, dyvysʹ.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I’ll ask for help when needed.",
+      "ukrainian": "Я попрошу допомоги, коли треба.",
+      "transliteration": "Ya poproshu dopomohy, koly treba.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "My voice is allowed to be heard.",
+      "ukrainian": "Мій голос має право бути почутим.",
+      "transliteration": "Miy holos maye pravo buty pochutym.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I can disagree, politely and clearly.",
+      "ukrainian": "Я можу не погодитися, ввічливо й чітко.",
+      "transliteration": "Ya mozhu ne podyhatysya, vviichlyvo y chіtko.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I won’t rush, I’ll do it right.",
+      "ukrainian": "Я не кваплюсь, я зроблю як треба.",
+      "transliteration": "Ya ne kvapyusʹ, ya zroblю yak treba.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I trust myself to learn out loud.",
+      "ukrainian": "Я довіряю собі, вчуся вголос.",
+      "transliteration": "Ya doviryayu sobi, vchu­sʹa vholos.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:19:43.568799"
+    },
+    {
+      "english": "I stay steady, even if it’s new.",
+      "ukrainian": "Я тримаюся рівно, навіть коли нове.",
+      "transliteration": "Ya trymayusya rivno, navitʹ koly nove.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:19:43.568799"
     }
   ],
-  "last_updated": "2026-12-10T08:53:49.415335"
+  "last_updated": "2026-12-11T10:19:43.568799"
 }
