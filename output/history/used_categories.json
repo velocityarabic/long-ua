@@ -991,7 +991,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-11"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-12"
     }
   ],
-  "last_updated": "2026-12-11T10:19:43.588766"
+  "last_updated": "2026-12-12T10:35:54.835193"
 }
