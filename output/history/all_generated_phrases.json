@@ -30999,7 +30999,399 @@
       "transliteration": "Nam potriben odyn chitskyi fokus, budʹ laska.",
       "category": "Purpose",
       "generated_at": "2026-12-17T23:41:35.215418"
+    },
+    {
+      "english": "I light a candle, then breathe.",
+      "ukrainian": "Я запалюю свічку, а потім дихаю.",
+      "transliteration": "Ya zapalyuyu svichku, a potim dyhuu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I open the window for air.",
+      "ukrainian": "Я відчиняю вікно, щоб провітрити.",
+      "transliteration": "Ya vidchynyayu vikno, shchob provitryty.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I put on comfy clothes right away.",
+      "ukrainian": "Я одразу переодягаюся в зручний одяг.",
+      "transliteration": "Ya odrazu pereodyahayusya v zručnyy odyah.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I check the weather before I leave.",
+      "ukrainian": "Я дивлюся погоду перед тим, як вийти.",
+      "transliteration": "Ya dyvlyusya pogodU pered tym, yak vyyty.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I grab my keys, wallet, and phone.",
+      "ukrainian": "Я беру ключі, гаманець і телефон.",
+      "transliteration": "Ya beru klyuchi, hamanets i telefon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I make the coffee a little stronger.",
+      "ukrainian": "Я роблю каву трішки міцнішою.",
+      "transliteration": "Ya roblyu kAVu trishky mitsnishoYu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I eat something salty, then something sweet.",
+      "ukrainian": "Я спершу їм щось солоне, а потім солодке.",
+      "transliteration": "Ya spershu yimu shchos solone, a potim solodke.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Hi, it’s me, did you call?",
+      "ukrainian": "Привіт, це я, ти телефонував?",
+      "transliteration": "Pryvit, tse ya, ty telefonuvav?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I need to ask one quick thing.",
+      "ukrainian": "Мені треба запитати одну дрібницю.",
+      "transliteration": "Meni treba zapytaty odnu dribnytsyu.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Can we reschedule for this afternoon?",
+      "ukrainian": "Можемо перенести на сьогодні по обіді?",
+      "transliteration": "Mozhemo perenesty na sohodni po obіdi?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I left you a voicemail, please listen.",
+      "ukrainian": "Я залишив тобі голосове повідомлення, послухай, будь ласка.",
+      "transliteration": "Ya zalyshyv tobi holosove povidomlennya, posluhay, budʹ laska.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Text me when you’re free later.",
+      "ukrainian": "Напиши мені, коли будеш вільний пізніше.",
+      "transliteration": "Napyshy meni, koly bude-sh vilʹnyy piznishe.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I’m calling from a different number.",
+      "ukrainian": "Я дзвоню з іншого номера.",
+      "transliteration": "Ya dzvonyu z inshogo nomera.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Sorry, wrong person, my mistake.",
+      "ukrainian": "Вибач, я помилився номером, перепрошую.",
+      "transliteration": "Vybach, ya pomylyvsya nomerom, pereproshuyu.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "You feel like home to me.",
+      "ukrainian": "Ти для мене як дім.",
+      "transliteration": "Ty dlya mene yak dim.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I love your eyes when you smile.",
+      "ukrainian": "Мені подобаються твої очі, коли ти усміхаєшся.",
+      "transliteration": "Meni podobalayutsya tvoyi ochi, koly ty usmihayeshsya.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "What should I know about you?",
+      "ukrainian": "Що мені важливо знати про тебе?",
+      "transliteration": "Shcho meni vazhlivo znaty pro tebe?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Tell me your favorite kind of connection.",
+      "ukrainian": "Розкажи, який зв’язок для тебе найтепліший.",
+      "transliteration": "Rozkazhi, yakyy zv’yazok dlya tebe nayteplishyy.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Can we plan a simple date?",
+      "ukrainian": "Можемо спланувати просте побачення?",
+      "transliteration": "Mozhemo splanuvaty proste pobachennya?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I like how you listen to me.",
+      "ukrainian": "Мені подобається, як ти мене слухаєш.",
+      "transliteration": "Meni podobayetsya, yak ty mene slukhaesh.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Do you want a slow romantic evening?",
+      "ukrainian": "Хочеш повільний романтичний вечір?",
+      "transliteration": "Khochesh povilnyy romantychnyy vechir?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Wisdom grows from lived experience.",
+      "ukrainian": "Мудрість народжується з прожитого досвіду.",
+      "transliteration": "Mudristʹ narodzhuyetsya z prozhytoho dosvidu",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Pause. Then choose your next move.",
+      "ukrainian": "Зупинись, а тоді обирай наступний крок.",
+      "transliteration": "Zupynyś, a todі obyray nastupnyy krok",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "No rush, let it settle in.",
+      "ukrainian": "Без поспіху, хай думка оселиться.",
+      "transliteration": "Bez pospikhu, khay dumka oselitsya",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Ask what matters most, today.",
+      "ukrainian": "Скажи собі, що справді важливо сьогодні.",
+      "transliteration": "Skazhy sobi, shcho spravdi vazhlyvo sʹohodni",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Learn the lesson, not the blame.",
+      "ukrainian": "Вчись уроку, а не шукай винних.",
+      "transliteration": "Vchysʹ urok u, a ne shukay vynnykh",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Be humble enough to change.",
+      "ukrainian": "Будь достатньо мудрим, щоб змінюватися.",
+      "transliteration": "Budʹ dostatnʹo mudrym, shchob zminyuvatysya",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Let fear speak, then lead differently.",
+      "ukrainian": "Нехай страх заговорить, та рішення буде інше.",
+      "transliteration": "Nekhay strakh zahovorytʹ, ta rishennya bude inshe",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I notice beauty in ordinary places.",
+      "ukrainian": "Я помічаю красу в звичних місцях.",
+      "transliteration": "Ya pomichayu krasyu v zvichaynykh mistsekh.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Happiness feels like a steady yes.",
+      "ukrainian": "Щастя відчувається як тихе так.",
+      "transliteration": "Shchastya vidchuvasya yak tykhe tak.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I let myself be human today.",
+      "ukrainian": "Я дозволяю собі бути живою людиною сьогодні.",
+      "transliteration": "Ya dozvolyayu sobi buty zhyvoyu lyudynoyu s'ogodni.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "One deep breath, and I soften.",
+      "ukrainian": "Один глибокий вдих, і я пом’якшуюсь.",
+      "transliteration": "Odyn hlybokyy vdykh, i ya pom'yakshuyus'.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I celebrate small courage, quietly.",
+      "ukrainian": "Я тихо святкую маленьку сміливість.",
+      "transliteration": "Ya tykho svyatkuyu malen'ku smislyvist'.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "My heart warms when I reach out.",
+      "ukrainian": "Моє серце зігрівається, коли я тягнуся назустріч.",
+      "transliteration": "Moye sertsia zіhrivayetsya, koly ya tiahnyusya nazustrich.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Today I choose joy, not control.",
+      "ukrainian": "Сьогодні я обираю радість, а не контроль.",
+      "transliteration": "S'ogodni ya obyrayu radist', a ne kontrol'.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I feel nervous, but I can do this.",
+      "ukrainian": "Мені трохи нервово, але я впораюся.",
+      "transliteration": "Meni trochy nervovo, ale ya vporayusya.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I’m frustrated, I really need space.",
+      "ukrainian": "Мені прикро і я хочу трохи простору.",
+      "transliteration": "Meni prykro i ya khochu trochy prostoru.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Something feels heavy in my chest.",
+      "ukrainian": "У мене в грудях щось важке.",
+      "transliteration": "U mene v grudyakh shchos vazhke.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I’m feeling anxious about tomorrow.",
+      "ukrainian": "Я хвилююся через завтрашній день.",
+      "transliteration": "Ya khvilyuyusya cherez zavtrashniy den'.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I’m relieved you noticed my effort.",
+      "ukrainian": "Мені легше, що ти помітив мій внесок.",
+      "transliteration": "Meni legshe, shcho ty pomitiv miy vnesok.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I feel inspired, like something clicks.",
+      "ukrainian": "Мене надихає, ніби все стає на місця.",
+      "transliteration": "Mene ndykhayе, nibi vse staye na mis'tsya.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I’m feeling lonely right now.",
+      "ukrainian": "Мені самотньо зараз.",
+      "transliteration": "Meni samotno zaraz.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Start with a question, make it art.",
+      "ukrainian": "Почни з запитання, перетвори його на мистецтво.",
+      "transliteration": "Pochny z zapytannya, peretvory yogo na mystetstvo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Change your angle, keep drawing.",
+      "ukrainian": "Зміни кут, і малюй далі, не зупиняйся.",
+      "transliteration": "Zminy kut, i maliuy dali, ne zupyniaysya.",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Let mistakes suggest your next move.",
+      "ukrainian": "Нехай помилки підказують наступний крок.",
+      "transliteration": "Nehai pomylky pidkazuiut nastupnyi krok.",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Take one object, give it a story.",
+      "ukrainian": "Візьми одну річ, і дай їй історію.",
+      "transliteration": "Vizmy odnu rich, i day yiyi istoriyu.",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Make two versions, then merge best bits.",
+      "ukrainian": "Зроби дві версії, а потім з’єднай найкраще.",
+      "transliteration": "Zroby dvi versiyi, a potim ziednay naikrashche.",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Describe the scene in five quick words.",
+      "ukrainian": "Опиши сцену п’ятьма короткими словами.",
+      "transliteration": "Opysky stseynu p’yatma korotkymy slovamy.",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Draw what you hear, not what you see.",
+      "ukrainian": "Малюй те, що чуєш, а не те, що бачиш.",
+      "transliteration": "Maliuy te, shcho chuesh, a ne te, shcho bachysh.",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I go back, even after a slip.",
+      "ukrainian": "Я повертаюся, навіть після зриву.",
+      "transliteration": "Ya povertayusya, navit pislya zryvu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "No drama, I just continue.",
+      "ukrainian": "Без драм, я просто продовжую.",
+      "transliteration": "Bez dram, ya prosto prodovzhuyu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I make it easier to start.",
+      "ukrainian": "Я роблю старт легшим.",
+      "transliteration": "Ya roblyu start легшym.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Even small effort beats perfect delays.",
+      "ukrainian": "Краще маленькі кроки, ніж ідеальні паузи.",
+      "transliteration": "Krashche malenki kropky, nizh idealni pauzy.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I track progress, not perfection.",
+      "ukrainian": "Я відстежую прогрес, а не досконалість.",
+      "transliteration": "Ya vidstezhuyu progres, a ne doskonalist.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "I keep the rhythm, day after day.",
+      "ukrainian": "Я тримаю ритм, день за днем.",
+      "transliteration": "Ya trymau rytm, den za dnem.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "When I quit, I come back faster.",
+      "ukrainian": "Якщо я зупиняюсь, повертаюся швидше.",
+      "transliteration": "Yakshcho ya zupynyayus, povertayus shvydshe.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:30.815959"
     }
   ],
-  "last_updated": "2026-12-17T23:41:35.215418"
+  "last_updated": "2026-12-18T22:52:30.815959"
 }
