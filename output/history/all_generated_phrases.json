@@ -31391,7 +31391,399 @@
       "transliteration": "Yakshcho ya zupynyayus, povertayus shvydshe.",
       "category": "Perseverance",
       "generated_at": "2026-12-18T22:52:30.815959"
+    },
+    {
+      "english": "Joy finds me between errands.",
+      "ukrainian": "Радість знаходить мене між справами.",
+      "transliteration": "Radistʹ znahodytʹ mene mizh spravamy.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I choose wonder over worry.",
+      "ukrainian": "Я обираю диво замість тривоги.",
+      "transliteration": "Ya obyrayU dyvo zamistʹ tryvohy.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I let silence be joyful too.",
+      "ukrainian": "Я дозволяю тиші бути радісною.",
+      "transliteration": "Ya dozvolyayu tyshi buty radisnoyu.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Fresh air makes my mind glow.",
+      "ukrainian": "Свіже повітря змушує голову світитися.",
+      "transliteration": "SviyE povitrya zmushuye holovu svitytysya.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "A kind message lifts me fast.",
+      "ukrainian": "Добре повідомлення швидко піднімає мене.",
+      "transliteration": "DobE povidomlennya shvykko pidnimae mene.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I dance in my head today.",
+      "ukrainian": "Сьогодні я танцюю в голові.",
+      "transliteration": "Sʹogodni ya tancyuyu v holovi.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Grateful breaths, and everything shifts.",
+      "ukrainian": "Дихаю вдячно, і все змінюється.",
+      "transliteration": "DyKhayu vdachno, i vse zminyuYetsya.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I want your shoulder, not your mask",
+      "ukrainian": "Я хочу твоє плече, а не маску",
+      "transliteration": "Ya khochu tvoie pleche, a ne masku",
+      "category": "Love",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Choose me, even on rough days",
+      "ukrainian": "Обирай мене навіть у важкі дні",
+      "transliteration": "Obirai mene navit u vazhki dni",
+      "category": "Love",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I feel chosen when you wait",
+      "ukrainian": "Я відчуваю себе обраною, коли ти чекаєш",
+      "transliteration": "Ya vidchuvayu sebe obranoyu, koly ty chekaiesh",
+      "category": "Love",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Let’s talk, then let it rest",
+      "ukrainian": "Поговорімо, а потім нехай відпустить",
+      "transliteration": "Pogovorimo, a potim nehai vidpustyt",
+      "category": "Love",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Your touch says we’re safe",
+      "ukrainian": "Твій дотик каже, що ми в безпеці",
+      "transliteration": "Tviy dotyk kazhe, shcho my v bezpeki",
+      "category": "Love",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I trust you with my soft heart",
+      "ukrainian": "Я довіряю тобі своє ніжне серце",
+      "transliteration": "Ya doviryayu tobi svoie nizhne sertse",
+      "category": "Love",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "When you text, my day warms up",
+      "ukrainian": "Коли ти пишеш, мій день зігрівається",
+      "transliteration": "Koly ty pyshesh, miy den zizhriivaietsya",
+      "category": "Love",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "What drinks pair well with this?",
+      "ukrainian": "Які напої добре пасують до цього?",
+      "transliteration": "Yaki napoyi dobre pasuyut do tsʹogo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do you offer gluten-free bread?",
+      "ukrainian": "Ви маєте безглютеновий хліб?",
+      "transliteration": "Vy mayete bezglyutenovyy khlib?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Is there a vegan option today?",
+      "ukrainian": "У вас сьогодні є веганський варіант?",
+      "transliteration": "U vasʹ sʹohodni ye veganʹsʹkyy variant?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Can I swap the side dish?",
+      "ukrainian": "Чи можна замінити гарнір?",
+      "transliteration": "Chy mozhna zaminity garnir?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do you have a lunch combo?",
+      "ukrainian": "У вас є обідній комбо-набір?",
+      "transliteration": "U vas ye obidniy kombо-nabir?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "What sauces do you recommend here?",
+      "ukrainian": "Які соуси ви радите до цієї страви?",
+      "transliteration": "Yaki sousy vy radite do tsʹoyi stravy?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Can I get extra bread, please?",
+      "ukrainian": "Можна додатково хліба, будь ласка?",
+      "transliteration": "Mozhna dodatkovo khliba, budʹ laska?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do you have this medicine in stock?",
+      "ukrainian": "У вас є це ліки в наявності?",
+      "transliteration": "U vas ye tse liky v nayavnоsti?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I need a price for this.",
+      "ukrainian": "Мені потрібна ціна на цей препарат.",
+      "transliteration": "Meni potribna tsina na tsey preparat.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Is there an alternative, without antibiotics?",
+      "ukrainian": "Чи є альтернатива без антибіотиків?",
+      "transliteration": "Chy ye alтернатива bez antybiotykiv?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "What form is best for nausea?",
+      "ukrainian": "Яка форма найкраща від нудоти?",
+      "transliteration": "Yaka forma naykrashcha vid nudoty?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Can you measure my dose with a syringe?",
+      "ukrainian": "Ви можете відміряти дозу шприцом?",
+      "transliteration": "Vy mozhете vidmiriyaty dozu shpritsom?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do I take it in the morning?",
+      "ukrainian": "Це потрібно приймати зранку?",
+      "transliteration": "Tse potribno pryymaty zranku?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Should I stop if I feel dizzy?",
+      "ukrainian": "Якщо запаморочилося, мені зупинитися?",
+      "transliteration": "Yakshcho zapamорochyloся, meni zupynytisya?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Send a voice note, right now.",
+      "ukrainian": "Надішли голосове повідомлення прямо зараз.",
+      "transliteration": "Nadišly golosove povidomlennya pryamо zaraz",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I repeat, even if it’s messy.",
+      "ukrainian": "Я повторюю, навіть якщо виходить каша.",
+      "transliteration": "Ya povtoryuyu, navitʹ yakshcho vykhodytʹ kasha",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Say it wrong, then correct kindly.",
+      "ukrainian": "Скажи неправильно, а потім м’яко виправ.",
+      "transliteration": "Skazhy nepravilʹno, a potim mya-ko vyprav",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Make one friend using simple Ukrainian.",
+      "ukrainian": "Зроби собі друга, навіть через просту українську.",
+      "transliteration": "Zroby sobi druhа, navitʹ cherez prostu ukrayinsʹku",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Today, read aloud for two minutes.",
+      "ukrainian": "Сьогодні почитай вголос дві хвилини.",
+      "transliteration": "Sʹogodni pochytaj vholos dvi khvylyny",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Treat mistakes as data, not shame.",
+      "ukrainian": "Помилки це дані, а не сором.",
+      "transliteration": "Pomylky ce dani, a ne sorom",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Text me back, then ask why.",
+      "ukrainian": "Напиши мені у відповідь, а потім спитай чому.",
+      "transliteration": "Napyshʹ meni u vidpovidʹ, a potim spytaj chomu",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Can I use a discount card?",
+      "ukrainian": "Чи можу я використати дисконтну картку?",
+      "transliteration": "Chy mozhу ya vykorystaty dyskontnu kartku?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do you price-match today?",
+      "ukrainian": "Ви зрівнюєте ціну з іншими магазинами сьогодні?",
+      "transliteration": "Vy zrivnyuyete tsinu z inshymy magazynamy s'ohodni?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Is the receipt included?",
+      "ukrainian": "Чек додається до покупки?",
+      "transliteration": "Chek dodayetsya do pokupky?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Can I pay in instalments?",
+      "ukrainian": "Чи можна оплатити частинами?",
+      "transliteration": "Chy mozhna oplatyty chastynamy?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do you accept contactless payments?",
+      "ukrainian": "Чи можна оплатити безконтактно?",
+      "transliteration": "Chy mozhna oplatyty bezkontaktno?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do you have loyalty points here?",
+      "ukrainian": "Тут нараховують бонусні бали?",
+      "transliteration": "Tut narakhovuyut bonusni baly?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Is this in stock right now?",
+      "ukrainian": "Це є в наявності прямо зараз?",
+      "transliteration": "Tse ye v nayavnosti priamo zaraz?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Can you send me the link?",
+      "ukrainian": "Можеш надіслати мені посилання?",
+      "transliteration": "Mozhes naдіslaty meni posylannya?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I need it in writing, please.",
+      "ukrainian": "Мені потрібно це в письмовому вигляді, будь ласка.",
+      "transliteration": "Meni potribno tse v pysmovomu vyhladi, bud laska.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Who should I contact for approvals?",
+      "ukrainian": "Кого мені питати щодо погоджень?",
+      "transliteration": "Kogo meni pytaty shchodo pohodzhen?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Let me know when it’s live.",
+      "ukrainian": "Скажи, будь ласка, коли це запустять.",
+      "transliteration": "Skazhі, bud laska, koly tse zapustyat.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Please add comments to my section.",
+      "ukrainian": "Будь ласка, додай коментарі до мого розділу.",
+      "transliteration": "Bud laska, doday komentarі do mogo rozdilu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I’ll handle the client follow-up.",
+      "ukrainian": "Я візьму на себе листування з клієнтом.",
+      "transliteration": "Ya vіzmu na sebe lystuvannya z kliyentom.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Can we move this to tomorrow?",
+      "ukrainian": "Можемо перенести це на завтра?",
+      "transliteration": "Mozhemo perenesty tse na zavtra?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Thanks for taking a moment to say hi.",
+      "ukrainian": "Дякую, що знаходите хвилинку, щоб привітатися.",
+      "transliteration": "Dyakuyu, shcho znakhodyte khvylynku, shchob pryvitatisya.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I’m happy to meet you face to face.",
+      "ukrainian": "Мені приємно познайомитися з вами наживо.",
+      "transliteration": "Meni pryємno poznayomytysya z vamy nazho.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Have you been to this place before?",
+      "ukrainian": "Ви вже бували тут раніше?",
+      "transliteration": "Vy vzhe buly tu ranshe?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Do you know what this event is about?",
+      "ukrainian": "Ви знаєте, про що саме цей захід?",
+      "transliteration": "Vy znayete, pro shcho same tse zakhid?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Let’s swap names, then we’ll chat.",
+      "ukrainian": "Давайте обміняємось іменами, а потім поспілкуємось.",
+      "transliteration": "Dавайте obminyayemos’ imenamy, a potім pospilkuyemos’.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "Sorry to bother you, are you with the group?",
+      "ukrainian": "Вибачте, я можу спитати, ви в цій групі?",
+      "transliteration": "Vybachte, ya mozhu spytaty, vy v tsiy hrupi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T23:45:55.411660"
+    },
+    {
+      "english": "I’m learning Ukrainian, please speak slowly.",
+      "ukrainian": "Я вчу українську, будь ласка, говоріть повільніше.",
+      "transliteration": "Ya vchu ukrayins’ku, bud’ laska, hovorit’ povilnishe.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T23:45:55.411660"
     }
   ],
-  "last_updated": "2026-12-18T22:52:30.815959"
+  "last_updated": "2026-12-18T23:45:55.411660"
 }
