@@ -1183,7 +1183,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-17"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-17"
     }
   ],
-  "last_updated": "2026-12-17T01:28:40.845831"
+  "last_updated": "2026-12-17T23:41:35.242491"
 }
