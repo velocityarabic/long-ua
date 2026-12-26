@@ -34527,7 +34527,399 @@
       "transliteration": "Ydy povil'nishe, odyn krok za raz.",
       "category": "Mindfulness",
       "generated_at": "2026-12-26T00:05:21.410167"
+    },
+    {
+      "english": "You always check in, just because.",
+      "ukrainian": "Ти завжди перевіряєш мене, просто так.",
+      "transliteration": "Ty zA v pereviryaesh mene, prostO tak.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "We swap stories, and it helps.",
+      "ukrainian": "Ми ділимося історіями, і мені легше.",
+      "transliteration": "My dilimosya istoriiyami, i meni lehsh e.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Your texts make my day brighter.",
+      "ukrainian": "Твої повідомлення роблять мій день яскравішим.",
+      "transliteration": "Tvoi povidomlennya robyat moyi den yashravishym.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "You spot my mood changes fast.",
+      "ukrainian": "Ти швидко помічаєш, коли в мене змінюється настрій.",
+      "transliteration": "Ty shvydko pomichayes, koly v mene zminyuetsya nastriy.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "You keep my secrets, no questions.",
+      "ukrainian": "Ти зберігаєш мої таємниці, без питань.",
+      "transliteration": "Ty zberigayesh moi taye mnytsi, bez pytan.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Let’s be goofy, no pressure.",
+      "ukrainian": "Давай будемо смішними, без тиску.",
+      "transliteration": "Davay b ude mo smishnymy, bez tysku.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I trust you with my hard days.",
+      "ukrainian": "Я довіряю тобі свої важкі дні.",
+      "transliteration": "Ya doviryayu tobi svoi vazki dni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Is your chest pressure getting worse?",
+      "ukrainian": "Тиск у грудях посилюється?",
+      "transliteration": "Tysk u hrudiakh posyluietsia?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Does your pain spread to arm?",
+      "ukrainian": "Біль віддає в руку?",
+      "transliteration": "Bil viddaie v ruku?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Do you have burning when you pee?",
+      "ukrainian": "У вас пече під час сечовипускання?",
+      "transliteration": "U vas peche pid chas sovypuskuvannia?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Any blood in your urine?",
+      "ukrainian": "Є кров у сечі?",
+      "transliteration": "Ye krov u sechi?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Do you have severe back or side pain?",
+      "ukrainian": "У вас сильний біль у спині або збоку?",
+      "transliteration": "U vas sylnyi bil u spyni abo zboku?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Are you vomiting and can't keep fluids?",
+      "ukrainian": "Ви блюєте і не можете пити?",
+      "transliteration": "Vy bliueite i ne mozhete pyty?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Are you very dehydrated, dizzy, thirsty?",
+      "ukrainian": "Вам дуже зневоднено, крутиться голова, хочеться пити?",
+      "transliteration": "Vam duzhe znevodneno, krutytsia holova, khochetsia pyty?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Feel inspired, then start anyway.",
+      "ukrainian": "Почни, навіть коли ще немає натхнення.",
+      "transliteration": "Pochny, navitʹ koli shche nemaie natkhennya.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Write the first thought, quickly.",
+      "ukrainian": "Запиши першу думку, швидко.",
+      "transliteration": "Zapyshy pershu dumku, shvydko.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Make one thing beautiful today.",
+      "ukrainian": "Зроби одну річ красивою сьогодні.",
+      "transliteration": "Zroby odnu richʹ krasivoyu sʹohodni.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Let curiosity open the next door.",
+      "ukrainian": "Хай цікавість відкриває наступні двері.",
+      "transliteration": "Khaj tsikavistʹ vidkryvai nastupni dveri.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Turn a doubt into a plan.",
+      "ukrainian": "Перетвори сумнів у план.",
+      "transliteration": "Peretvory sumniv u plan.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Share your idea, even softly.",
+      "ukrainian": "Поділися своєю ідеєю, навіть тихо.",
+      "transliteration": "Podilisya svoyeyu ideye, navitʹ tyho.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Pick a song that moves you.",
+      "ukrainian": "Обери пісню, яка тебе рухає.",
+      "transliteration": "Obery pisnyu, yaka tebe rukhaie.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I measure outcomes, not vibes.",
+      "ukrainian": "Я міряю результат, а не настрій.",
+      "transliteration": "Ya miryayu rezultat, a ne nastroy.",
+      "category": "Success",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I do it earlier, not later.",
+      "ukrainian": "Я починаю раніше, а не пізніше.",
+      "transliteration": "Ya pochynayu ranshe, a ne piznishe.",
+      "category": "Success",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "My calendar protects my best hours.",
+      "ukrainian": "Мій календар захищає мої найкращі години.",
+      "transliteration": "Miy kalendar zakhyshchaye moi naykrashchi hodyny.",
+      "category": "Success",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I make room for recovery too.",
+      "ukrainian": "Я даю місце відновленню теж.",
+      "transliteration": "Ya dayu mistse vidnovlennyu tezh.",
+      "category": "Success",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I keep promises, even small ones.",
+      "ukrainian": "Я виконую обіцянки, навіть маленькі.",
+      "transliteration": "Ya vykonuyu obitsyanki, navit malenk.",
+      "category": "Success",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Progress comes when I show up daily.",
+      "ukrainian": "Рух вперед приходить, коли я щодня з’являюся.",
+      "transliteration": "Rukh vpered prikhodyt, koly ya shchodnya zʹyavlyayusya.",
+      "category": "Success",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I ask, then I act immediately.",
+      "ukrainian": "Я питаю, і дію одразу.",
+      "transliteration": "Ya pytayu, i diyuyu odrazu.",
+      "category": "Success",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I practice Ukrainian with my neighbor.",
+      "ukrainian": "Я практикую українську з сусідом.",
+      "transliteration": "Ya praktykuy ukrayins'ku z susidom.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I take pottery classes after work.",
+      "ukrainian": "Я ходжу на гончарні заняття після роботи.",
+      "transliteration": "Ya hodzhu na honcharni zanyattya pislya roboty.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I organize my pantry on Sundays.",
+      "ukrainian": "Я впорядковую комору по неділях.",
+      "transliteration": "Ya vporiadkovuyu komoru po nedil'akh.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I cook ramen, then watch comedy.",
+      "ukrainian": "Я готую рамен, а потім дивлюся комедію.",
+      "transliteration": "Ya hotuyu ramen, a potim dyvlyusya komediyu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I learn knots for camping season.",
+      "ukrainian": "Я вчу вузли для сезону кемпінгу.",
+      "transliteration": "Ya vchu vuzly dlya sezonu kempingu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I play table tennis at the gym.",
+      "ukrainian": "Я граю в настільний теніс у спортзалі.",
+      "transliteration": "Ya grayu v nastil'nyy tenis u sportzali.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I write postcards, real ones, not text.",
+      "ukrainian": "Я пишу листівки, справжні, не повідомлення.",
+      "transliteration": "Ya pishu lystivky, spravzhni, ne povidomlennya.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Hi, what pastries are bestsellers?",
+      "ukrainian": "Привіт, які у вас найпопулярніші круасани чи слойки?",
+      "transliteration": "Pryvit, yaki u vas naypopulyarnishi kruasany chy sloyky?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I’d like a cappuccino, no foam.",
+      "ukrainian": "Мені, будь ласка, капучино без пінки.",
+      "transliteration": "Meni, budʹ laska, kapuchino bez pinky.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Can you recommend a hot chocolate?",
+      "ukrainian": "Порадьте, будь ласка, гарячий шоколад.",
+      "transliteration": "Poradʹte, budʹ laska, haryachyy shokolad.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "What’s your freshest bread right now?",
+      "ukrainian": "Який хліб у вас найсвіжіший зараз?",
+      "transliteration": "Yakyy khlib u vas naysvizhishyy zaraz?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "I’ll take an almond pastry, please.",
+      "ukrainian": "Я візьму мигдалеву слойку, будь ласка.",
+      "transliteration": "Ya vizmu mygdalu sloyku, budʹ laska.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Make it less sweet, please.",
+      "ukrainian": "Зробіть, будь ласка, менш солодко.",
+      "transliteration": "Zrobitʹ, budʹ laska, mensh solodko.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Is the bagel toasted or plain?",
+      "ukrainian": "Бейгл у вас підсмажений чи звичайний?",
+      "transliteration": "Bayhl u vas pidsmazhenyy chy zvychaynyy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Where is the ticket office?",
+      "ukrainian": "Де знаходиться каса квитків?",
+      "transliteration": "De ZNAHODYTsya kasa kvytkiv?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "How much is a one-way ticket?",
+      "ukrainian": "Скільки коштує квиток в один бік?",
+      "transliteration": "SKILky koshtuye kvytok v ODYN bik?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Is there a ticket machine here?",
+      "ukrainian": "Тут є автомат для квитків?",
+      "transliteration": "TUT ye avTOMAT dlya kvytkiv?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "What bus number goes downtown?",
+      "ukrainian": "Який номер автобуса їде в центр?",
+      "transliteration": "YakYY NOMer avtobusa yide v TSENTR?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Which stop should I get off?",
+      "ukrainian": "На якій зупинці мені виходити?",
+      "transliteration": "Na YAKYy zupyntsi meni VYKHODYty?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Does this route pass the station?",
+      "ukrainian": "Цей маршрут їде повз вокзал?",
+      "transliteration": "TseYY marshrut yide povz VOKZAL?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Can I transfer here to metro?",
+      "ukrainian": "Чи можна тут пересісти на метро?",
+      "transliteration": "Chy mozhna TUT peresisty na METRO?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "What time do we start?",
+      "ukrainian": "О котрій годині ми починаємо?",
+      "transliteration": "O kotríy hodiṇ my pochynaemo?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Is there a coat check?",
+      "ukrainian": "У вас є гардероб?",
+      "transliteration": "U vas ye hardérob?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Can I take the main course?",
+      "ukrainian": "Можна мені основну страву?",
+      "transliteration": "Mozhna meni oSNOVnu stravu?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Do we sing together or just listen?",
+      "ukrainian": "Ми співаємо разом чи просто слухаємо?",
+      "transliteration": "My spívayemo razom chy prosto slukhaemo?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Where’s the best spot for photos?",
+      "ukrainian": "Де найкраще місце для фото?",
+      "transliteration": "De naykrashche mistse dlya FOTO?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Happy birthday, I brought a cake!",
+      "ukrainian": "З днем народження, я приніс торт!",
+      "transliteration": "Z dnem narodzhennya, ya prýnís t!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T23:43:38.101300"
+    },
+    {
+      "english": "Could we switch to louder music?",
+      "ukrainian": "Можна зробити музику гучнішою?",
+      "transliteration": "Mozhna zrobyty muzyku GUCHNISHoyu?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T23:43:38.101300"
     }
   ],
-  "last_updated": "2026-12-26T00:05:21.410167"
+  "last_updated": "2026-12-26T23:43:38.101300"
 }
