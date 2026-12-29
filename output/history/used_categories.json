@@ -1567,7 +1567,39 @@
     {
       "category": "Hotel & Accommodation",
       "date": "2026-12-27"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-29"
     }
   ],
-  "last_updated": "2026-12-27T23:59:56.214291"
+  "last_updated": "2026-12-29T03:01:24.799334"
 }
