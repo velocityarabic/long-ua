@@ -1599,7 +1599,39 @@
     {
       "category": "Balance",
       "date": "2026-12-29"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-30"
     }
   ],
-  "last_updated": "2026-12-29T03:01:24.799334"
+  "last_updated": "2026-12-30T02:22:31.882820"
 }
