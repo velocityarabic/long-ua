@@ -36095,7 +36095,399 @@
       "transliteration": "Ya trymayu stil chystym mizh zadachamy.",
       "category": "Daily Routine",
       "generated_at": "2026-12-30T02:22:31.851081"
+    },
+    {
+      "english": "I pick one skill to train.",
+      "ukrainian": "Я обираю одну навичку для тренування.",
+      "transliteration": "Ya obyrayu odnu navichku dlya trenuvannya.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I learn by doing, not watching.",
+      "ukrainian": "Я вчуся діючи, а не лише дивлячись.",
+      "transliteration": "Ya vchusya diyuchy, a ne lyshe dyvlyachys.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Today I ask for help early.",
+      "ukrainian": "Сьогодні я рано прошу про допомогу.",
+      "transliteration": "S'ogodni ya rano proshu pro dopomohu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I pause, then choose my next move.",
+      "ukrainian": "Я зупиняюся, а тоді обираю наступний крок.",
+      "transliteration": "Ya zupinyayusya, a tod obyrayu nastupnyy krok.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I practice speaking slowly, clearly, now.",
+      "ukrainian": "Я тренуюся говорити повільно й чітко, зараз.",
+      "transliteration": "Ya trenuyusya hovoryty povil'no y chitko, zaraz.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I turn doubt into one concrete question.",
+      "ukrainian": "Я перетворюю сумнів на одне конкретне запитання.",
+      "transliteration": "Ya peretvoryuyu sumniv na odne konkretne zapytannya.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I notice what energizes me today.",
+      "ukrainian": "Я помічаю, що мене заряджає сьогодні.",
+      "transliteration": "Ya pomichayu, shcho mene zaradzhaye s'ogodni.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "No way, that actually happened?",
+      "ukrainian": "Невже, це правда сталося?",
+      "transliteration": "Nevzhe, tse pravda stalosya?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Stop flexing, just chill.",
+      "ukrainian": "Та не гни спину, просто розслабся.",
+      "transliteration": "Ta ne gni spynu, prosto rozslabsya.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I’m running late, my bad.",
+      "ukrainian": "Я запізнююсь, вибач.",
+      "transliteration": "Ya zapiznyuyus, vybach.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "You’re messing with me, right?",
+      "ukrainian": "Ти ж з мене не жартуєш?",
+      "transliteration": "Ty zh z mene ne zhartuyesh?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Let me check, give me a sec.",
+      "ukrainian": "Зараз гляну, дайте хвилинку.",
+      "transliteration": "Zaraz glyanu, dayte khvylynku.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Sounds good, I’m in.",
+      "ukrainian": "Домовились, я в темі.",
+      "transliteration": "Domovylos, ya v temi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Don’t be salty, please.",
+      "ukrainian": "Не будь таким кислим, будь ласка.",
+      "transliteration": "Ne bud takym kyslym, bud laska.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Happiness is a choice I keep making.",
+      "ukrainian": "Щастя це вибір, який я зберігаю.",
+      "transliteration": "Schastya tse vybir, yakyy ya zbyerihayu.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I notice joy, even between chores.",
+      "ukrainian": "Я помічаю радість навіть між справами.",
+      "transliteration": "Ya pomichayu radistʹ navitʹ mizh spravamy.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Today I drink in simple things.",
+      "ukrainian": "Сьогодні я вбираю прості речі.",
+      "transliteration": "Sʹohodni ya vbyerabayu prosti rech.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "My mind relaxes, and so does my day.",
+      "ukrainian": "Мій розум заспокоюється, і день легшає.",
+      "transliteration": "Miy rozum zaspokoyuyetsʹya, i denʹ lezhshayye.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I let compliments land without shrinking.",
+      "ukrainian": "Я дозволяю компліментам лягати без зменшення.",
+      "transliteration": "Ya dozvolyayu komplimentam lʹagaty bez zmenshennya.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I reach out, and my heart opens.",
+      "ukrainian": "Я тягнуся до людей, і серце відкривається.",
+      "transliteration": "Ya tyagnusya do lyudey, i sertse vidkryvayetsya.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Small wins count, I remember that.",
+      "ukrainian": "Малі перемоги мають значення, я це пам’ятаю.",
+      "transliteration": "Mali peremohy mayutʹ znachennya, ya tse pamʺyatayu.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Is it available today, not backordered?",
+      "ukrainian": "Воно є сьогодні, без очікування?",
+      "transliteration": "Vono ye SOGODNI, bez OCHIKUVANNYa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "What sizes do you have in stock?",
+      "ukrainian": "Які розміри зараз є в наявності?",
+      "transliteration": "Yaki rozmiry zaraz ye v NAYAVNOSTI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Do I need an account to buy?",
+      "ukrainian": "Мені потрібен акаунт, щоб купити?",
+      "transliteration": "Meni potriben akKOUNT, shchob kupyty?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Can I pay with a Ukrainian card?",
+      "ukrainian": "Можна оплатити українською карткою?",
+      "transliteration": "MOZHNA oplatyty ukRayinSkoiu kartkoiu?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Do you offer gift wrapping service?",
+      "ukrainian": "У вас є подарункова упаковка?",
+      "transliteration": "U vas ye podARUNKOVA upakovka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "How long is the warranty for this?",
+      "ukrainian": "На який термін гарантія на це?",
+      "transliteration": "Na yakyi TERMIN HARantiya na tse?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "What is your return window, exactly?",
+      "ukrainian": "Який термін повернення, точно?",
+      "transliteration": "Yakyi TERMIN poVErnennya, TOchno?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "What comes with it?",
+      "ukrainian": "Що входить у це замовлення, будь ласка?",
+      "transliteration": "Shcho vkhodyt u tse zamovlennia, bud laska?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I need a fork, please.",
+      "ukrainian": "Можна мені, будь ласка, виделку?",
+      "transliteration": "Mozhna meni, bud laska, vydeŁku?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Do you have kids meals?",
+      "ukrainian": "У вас є дитячі порції?",
+      "transliteration": "U vas ye dytiiachi portsii?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Can I get less salt?",
+      "ukrainian": "Будь ласка, зробіть менш солоне.",
+      "transliteration": "Bud laska, zrobit men sh solone.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Do you have fresh squeezed juice?",
+      "ukrainian": "Чи є свіжовичавлений сік?",
+      "transliteration": "Chy ye svižovyčavlenyi sik?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Can I substitute rice for pasta?",
+      "ukrainian": "Чи можна замінити пасту на рис?",
+      "transliteration": "Chy mozhna zaminity pastu na rys?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "How long does delivery take?",
+      "ukrainian": "Скільки приблизно займе доставка?",
+      "transliteration": "Skilky pryblyzno zaime dostavka?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Joy grows when I tidy one corner",
+      "ukrainian": "Радість росте, коли я прибираю один куточок",
+      "transliteration": "Radistʹ zrost, koly ya prybyrayu odyn kutochek",
+      "category": "Joy",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I smell bread, and my heart softens",
+      "ukrainian": "Я чую запах свіжого хліба, і серце м’якшає",
+      "transliteration": "Ya chuyu zapakh sviʹzhogo khliba, i sertsye mʹyakshaye",
+      "category": "Joy",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I step outside, and everything brightens",
+      "ukrainian": "Я виходжу надвір, і все стає світлішим",
+      "transliteration": "Ya vykhodyu nadvir, i vsye staye svitlishym",
+      "category": "Joy",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "My joy is real, even small",
+      "ukrainian": "Моя радість справжня, навіть зовсім маленька",
+      "transliteration": "Moya radistʹ spravzhnya, navitʹ zovsim malenʹka",
+      "category": "Joy",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "A cozy scarf makes me feel loved",
+      "ukrainian": "Хустинка або шарф дарують мені відчуття турботи",
+      "transliteration": "Khustynka abo shar daruyutʹ meni vdchuttya turboty",
+      "category": "Joy",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I take a pause, and breathe joyfully",
+      "ukrainian": "Я роблю паузу, і дихаю радісно",
+      "transliteration": "Ya roblyu pauzu, i dykhayu radisno",
+      "category": "Joy",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I greet my day with a smile",
+      "ukrainian": "Я вітаю свій день усмішкою, і стає легше",
+      "transliteration": "Ya vitayu sviy den usmishkoyu, i staye lehshme",
+      "category": "Joy",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I feel hopeful, but cautiously.",
+      "ukrainian": "Я відчуваю надію, але обережно.",
+      "transliteration": "Ya vidchuvayu nadiyu, ale OBEREZhno.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "My patience is wearing thin.",
+      "ukrainian": "Моя терплячість уже на межі.",
+      "transliteration": "Moya TERPLyaCHIST vteže na MEZHI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I’m trying not to panic.",
+      "ukrainian": "Я намагаюся не панікувати.",
+      "transliteration": "Ya namagayusya ne panikuVATI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I feel excited and a bit nervous.",
+      "ukrainian": "Мені водночас і радісно, і трохи лячно.",
+      "transliteration": "Meni vodnochas i RADisno, i TROKhY lyachno.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "That laugh lifted my mood.",
+      "ukrainian": "Той сміх підняв мені настрій.",
+      "transliteration": "Toy SMKh pidnyav meni nastroY.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I feel drained, need a reset.",
+      "ukrainian": "Я виснажений, мені потрібна пауза.",
+      "transliteration": "Ya vysnazhenyy, meni potrIBna paUZA.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I can feel calm settling in.",
+      "ukrainian": "Я відчуваю, як утішає спокій.",
+      "transliteration": "Ya vIdchuvayu, yak utiSHAye spokIy.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I need a copy of that file.",
+      "ukrainian": "Мені потрібна копія цього файлу.",
+      "transliteration": "Meni potribna kopiia tsoho failu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Please update me on next steps.",
+      "ukrainian": "Будь ласка, оновіть мене щодо наступних кроків.",
+      "transliteration": "Budʹ laska, onovite mene shchodo nastupnykh krokiv.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Can you share the draft link?",
+      "ukrainian": "Можеш скинути посилання на чернетку?",
+      "transliteration": "Mozhesh skynuty posylannia na chernetku?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "I’m stuck on this worksheet.",
+      "ukrainian": "Я застряг на цій робочій таблиці.",
+      "transliteration": "Ia zastriah na tsi robochii tablytsi.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Let’s align before the meeting.",
+      "ukrainian": "Давайте узгодимось перед зустріччю.",
+      "transliteration": "Davaite uzhodymosʹ pered zustrichchiu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Is the printer working today?",
+      "ukrainian": "Принтер сьогодні працює?",
+      "transliteration": "Prynter sohodni pratsiuie?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T01:06:35.738879"
+    },
+    {
+      "english": "Where is the office schedule posted?",
+      "ukrainian": "Де в офісі розміщений графік?",
+      "transliteration": "De v ofisi rozmishchenyi hrafik?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T01:06:35.738879"
     }
   ],
-  "last_updated": "2026-12-30T02:22:31.851081"
+  "last_updated": "2026-12-31T01:06:35.738879"
 }

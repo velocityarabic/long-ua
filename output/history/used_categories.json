@@ -1631,7 +1631,39 @@
     {
       "category": "Daily Routine",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T02:22:31.882820"
+  "last_updated": "2026-12-31T01:06:35.758573"
 }
